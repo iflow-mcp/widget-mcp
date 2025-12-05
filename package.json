@@ -1,5 +1,5 @@
 {
-  "name": "widget-mcp",
+  "name": "@iflow-mcp/widget-mcp",
   "version": "0.1.0",
   "description": "UI widget for your LLM",
   "type": "module",
